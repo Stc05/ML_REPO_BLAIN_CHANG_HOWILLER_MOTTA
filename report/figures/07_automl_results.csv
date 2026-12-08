@@ -1,0 +1,5 @@
+model,avg precision,95% CI,caught top 1%,caught top 5%,coverage top 5%,AP mean over folds,AP std over folds
+Random,0.005,"[0.0040, 0.0073]",5,13,0.051,0.0059,0.0015
+CVSS score,0.0123,"[0.0082, 0.0194]",15,52,0.202,0.0138,0.0042
+Baseline (default LR),0.035,"[0.0261, 0.0481]",33,96,0.374,0.0444,0.0109
+AutoML,0.0966,"[0.0529, 0.1505]",53,115,0.447,0.1103,0.0512
